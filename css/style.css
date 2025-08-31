@@ -4,6 +4,7 @@
     --text-link--hover: #4837ff;
     --colo-butt-lin: #f77062;
     --logo-bg: #ff8177;
+    --body-bg-colo: #141414;
 
     --logo-size: 2rem;
 
@@ -14,11 +15,13 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Kumbh Sans', sans-serif;
+
 }
 
 body {
-    font-family: 'Kumbh Sans', sans-serif;
     line-height: 1.6;
+    background-color: var(--body-bg-colo);
 }
 
 img {
@@ -28,7 +31,7 @@ img {
 h1,
 h2 {
     font-weight: 900;
-    line-height: 1.2;
+    line-height: 1;
     margin: 10px 0;
 }
 
@@ -48,6 +51,11 @@ a {
     height: 70px;
     background-color: var(--header-bg);
     color: var(--text-colo);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 4px 12px -2px rgba(255, 255, 255, 0.15);
+
 }
 
 .container {
@@ -68,11 +76,7 @@ a {
     height: 100%;
 }
 
-.header nav {
-    position: sticky;
-    top: 0;
-    l z-index: 000;
-}
+.header nav {}
 
 .header ul {
     display: flex;
@@ -109,4 +113,113 @@ a {
     -webkit-text-fill-color: transparent;
     -moz-text-fill-color: transparent;
 
+}
+
+.showe-case {
+    color: var(--text-colo);
+    padding-top: 60px;
+}
+
+.showe-case .grid {
+    overflow: visible;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 55% 45%;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 0 50px;
+}
+
+.text-anitmion {
+    font-size: 4rem;
+    background: linear-gradient(to top, #ff0844,
+            #f77062);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+.text-anitmion-2 {
+    background: linear-gradient(to top, #b721ff,
+            #21d4fd);
+    background-size: 100%;
+    font-size: 4rem;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+.desction p {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: var(--text-colo);
+    font-weight: 700;
+
+}
+
+/* .btn-show-case {
+    font-size: 1rem;
+    background: linear-gradient(to top, #f77062, #ff0844);
+    padding: 14px 34px;
+    color: var(--text-colo);
+    margin-top: 1rem;
+    border: none;
+    position: relative;
+    outline: none;
+    transition: background ease-in-out 0.15s;
+
+}
+
+.btn-show-case::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background-color: #4837ff;
+    width: 0;
+}
+
+.btn-show-case:hover ::after {
+    width: 100%;
+} */
+.btn-show-case {
+    font-size: 1rem;
+    background: linear-gradient(to top, #f77062, #ff0844);
+    padding: 14px 34px;
+    color: #fff;
+    margin-top: 1rem;
+    border: none;
+    position: relative;
+    outline: none;
+    overflow: hidden;
+    /* تا ::after بیرون نزنه */
+    z-index: 1;
+    cursor: pointer;
+}
+
+.btn-show-case::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: #4837ff;
+    width: 0;
+    z-index: -1;
+    /* پشت متن باشه */
+    transition: width 0.3s ease-in-out;
+    /* انیمیشن برای width */
+}
+
+/* وقتی موس میره روی دکمه */
+.btn-show-case:hover::after {
+    width: 100%;
+    /* سایه یا رنگ کل دکمه رو پر میکنه */
 }
