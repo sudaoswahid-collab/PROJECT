@@ -62,7 +62,7 @@ a {
     overflow: auto;
     margin: 0 auto;
     padding: 0 40px;
-    max-width: 1100px;
+    max-width: 1200px;
 }
 
 .header .flex {
@@ -222,4 +222,86 @@ a {
 .btn-show-case:hover::after {
     width: 100%;
     /* سایه یا رنگ کل دکمه رو پر میکنه */
+}
+
+.state {
+    padding-top: 150px;
+}
+
+.text-centure {
+    text-align: center;
+}
+
+.state-heading {
+    margin: 0 auto;
+    font-weight: bolder;
+    background: linear-gradient(to top, #b721ff,
+            #21d4fd);
+    background-size: 100%;
+    font-size: 2.5em;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+.state .flex-1 {
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 400px;
+    border-radius: 10px;
+    height: 525px;
+    margin: 20px;
+    position: relative;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0)0%, rgba(17, 17, 17, 0.6)100%), url(/images/pic3.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: transform 0.15s ease-in-out;
+    transform: translateY(0);
+}
+
+/* .flex:last-child {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0)0%, rgba(17, 17, 17, 0.6)100%), url(/images/pic3.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+} */
+
+.card:hover {
+    transform: translateY(-20px);
+}
+
+.card h1 {
+    padding: 20px;
+    top: 350px;
+    font-size: 2rem;
+    color: var(--text-colo);
+    position: absolute;
+    text-transform: capitalize;
+}
+
+.card p {
+    padding: 30px 0;
+    top: 380px;
+    color: var(--text-colo);
+    font-weight: bolder;
+    font-size: 1.5rem;
+    left: 20px;
+
+    position: absolute;
+}
+
+.card button {
+    left: 20px;
+    padding: 10px 20px;
+    top: 470px;
+    border: none;
+    outline: none;
+    color: var(--text-colo);
+    background-color: #ff0844;
+    position: absolute;
 }
