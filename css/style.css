@@ -305,3 +305,116 @@ a {
     background-color: #ff0844;
     position: absolute;
 }
+
+/* footer  */
+/* .footer {
+    padding-top: 100px;
+}
+
+.about {
+    margin: 20px;
+    justify-content: start;
+}
+
+.flex-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex .about h3 {
+    color: var(--text-colo);
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+    font-weight: bolder;
+
+}
+
+.flex .about a {
+    text-decoration: none;
+    color: var(--text-colo);
+    text-align: left;
+    font-size: 1.3em;
+    line-height: 1.4;
+    font-weight: bolder;
+    text-transform: capitalize;
+    margin: 10px;
+    padding: 20px;
+}
+
+
+.footer .flex-2 a {
+    justify-content: start;
+} */
+/* Footer اصلاح شده */
+.footer {
+    /* یا هر رنگ دلخواه */
+    color: var(--text-colo);
+    padding-top: 100px;
+}
+
+.footer .flex-2 {
+    display: flex;
+
+    align-items: flex-start;
+    flex-wrap: nowrap;
+
+}
+
+/* هر بخش about */
+.footer .about {
+    display: flex;
+    flex-direction: column;
+    margin: 40px;
+}
+
+/* عنوان بخش‌ها */
+.footer .about h3 {
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+}
+
+/* لیست لینک‌ها افقی */
+.footer .about ul {
+
+    list-style: none;
+}
+
+/* لینک‌ها */
+.footer .about a {
+    text-decoration: none;
+    color: var(--text-colo);
+    font-size: 1rem;
+    padding: 5px 10px;
+    /* کمتر از قبل */
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.footer .about a:hover {
+    color: var(--text-link--hover);
+}
+
+.soical-aprt {
+    padding-top: 80px;
+}
+
+.flex-3 {
+    justify-content: space-between;
+
+}
+
+
+.flex-3 .logo-3 {
+    font-size: 1.4rem;
+    font-weight: 300;
+}
+
+.social-icons i {
+    color: #ff0844;
+    font-size: 1.5rem;
+}
+
+.social-icons i:hover {
+    color: #f77062;
+}
